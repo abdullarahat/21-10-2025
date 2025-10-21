@@ -1,0 +1,196 @@
+/* div {
+  width: 150px;
+  height: 150px;
+  background-color: yellow;
+  border: 1px solid black;
+  transition: width 5s;
+}
+
+myDiv{
+   transform: rotateX(90deg);
+} */
+/* 
+div {
+  width: 100px;
+  height: 100px;
+  background: rgb(255, 251, 0);
+  transition: width 2s;
+}
+
+#div1 {transition-timing-function: linear;}
+#div2 {transition-timing-function: ease;}
+#div3 {transition-timing-function: ease-in;}
+#div4 {transition-timing-function: ease-out;}
+#div5 {transition-timing-function: ease-in-out;}
+
+div:hover {
+  width: 300px;
+} */
+
+/* div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: width 2s, height 4s, background-color 3s;
+     transition-delay: 10s;
+}
+
+div:hover {
+  width: 300px;
+  height: 300px;
+  background-color: orange;
+    transition-delay: 10s;
+} */
+
+/* div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
+} */
+
+/* .button {
+  background-color: #04AA6D;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+} */
+/* 
+.button {
+  background-color: white;
+  border: none;
+  color: black;
+  padding: 16px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+
+.button1 {border: 2px solid #04AA6D;}
+.button2 {border: 2px solid #008CBA;}
+.button3 {border: 2px solid #f44336;}
+.button4 {border: 2px solid #e7e7e7;}
+.button5 {border: 2px solid #555555;}
+
+.button1:hover {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.button2:hover {
+  background-color: #008CBA;
+  color: white;
+}
+
+.button3:hover {
+  background-color: #f44336;
+  color: white;
+}
+
+.button4:hover {background-color: #e7e7e7;}
+
+.button5:hover {
+  background-color: #555555;
+  color: white;
+} */
+
+/* 
+.container {
+  position: relative;
+  width: 50%;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: .5s ease;
+  background-color: #008CBA;
+}
+
+.container:hover .overlay {
+  opacity: 1;
+}
+
+.text {
+  color: white;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+  text-align: center;
+} */
+
+
+/* :root {
+  --primary-bg-color: #1e90ff;
+  --primary-color: #ffffff; 
+}
+
+body {
+  background-color: var(--primary-bg-color);
+}
+
+.container {
+  color: var(--primary-bg-color);
+  background-color: var(--primary-color);
+  padding: 15px;
+}
+
+.container h2 {
+  border-bottom: 2px solid var(--primary-bg-color);
+}
+
+.container .note {
+  border: 1px solid var(--primary-bg-color);
+  padding: 10px;
+} */
+
+
+.Footer{
+    width: 100%;
+    height: 130px;
+    color: chartreuse;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 60%;color: rgb(255, 0, 255);
+    font-weight: 900;
+}
+
+
